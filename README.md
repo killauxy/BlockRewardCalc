@@ -1,4 +1,3 @@
-<!-- fallback_BlockRewardCalc_20261212231030_70022 -->
 
 # BlockRewardCalc
 
